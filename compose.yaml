@@ -1,0 +1,78 @@
+name: tracelift-v3
+x-db-vars: &db-vars
+  TL_MYSQL_HOST: mysql
+  TL_MYSQL_PASSWORD: ${TL_MYSQL_PASSWORD:?Run scripts/init_env.py first}
+  TL_REDIS_URL: redis://:${TL_REDIS_PASSWORD:?Missing Redis password}@redis:6379/1
+  TL_BASE_URL: "${TL_BASE_URL:-}"
+  TL_MODEL: "${TL_MODEL:-}"
+  TL_API_KEY: "${TL_API_KEY:-}"
+  TL_MAX_CALLS: "${TL_MAX_CALLS:-9}"
+  TL_IN_PER_MILLION: "${TL_IN_PER_MILLION:-}"
+  TL_OUT_PER_MILLION: "${TL_OUT_PER_MILLION:-}"
+  TL_TIMEOUT: "${TL_TIMEOUT:-30}"
+x-app: &app
+  image: tracelift:3
+  build: .
+  restart: unless-stopped
+  environment: *db-vars
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: tracelift
+      MYSQL_USER: tracelift
+      MYSQL_PASSWORD: ${TL_MYSQL_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${TL_MYSQL_ROOT:?Missing MySQL root password}
+    volumes:
+      - db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_PASSWORD mysql -h 127.0.0.1 -u tracelift tracelift -e 'SELECT 1'"]
+      interval: 5s
+      timeout: 4s
+      retries: 35
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    environment:
+      REDISCLI_AUTH: ${TL_REDIS_PASSWORD}
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${TL_REDIS_PASSWORD}"]
+    volumes:
+      - messages:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  api:
+    <<: *app
+    environment:
+      <<: *db-vars
+      TL_JWT_SECRET: ${TL_JWT_SECRET:?Missing signing key}
+    ports:
+      - "127.0.0.1:8018:8018"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8018/api/v1/config',timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  worker:
+    <<: *app
+    command: ["python", "-m", "celery", "-A", "app.worker:celery", "worker", "-P", "threads", "-c", "4", "-l", "INFO"]
+    depends_on:
+      api:
+        condition: service_healthy
+  beat:
+    <<: *app
+    command: ["python", "-m", "celery", "-A", "app.worker:celery", "beat", "--schedule=/tmp/tl-beat", "--pidfile=/tmp/tlbeat.pid", "-l", "INFO"]
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  db:
+  messages:

@@ -1,0 +1,221 @@
+{
+  "mode": "local",
+  "total": 6,
+  "matched": 6,
+  "fallbacks": 0,
+  "extra_tools": 0,
+  "model_calls": 0,
+  "blocked_advice": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "referenced_proposals": 0,
+  "ambiguous": 0,
+  "cases": [
+    {
+      "case": 1,
+      "expected": "stop",
+      "actual": "stop",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 367,
+        "follow_up": ""
+      },
+      "citations": [
+        "H02",
+        "H04"
+      ],
+      "advice": "",
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "complete": true,
+      "fallback": false,
+      "model": null,
+      "estimated_cny": null,
+      "elapsed_ms": 389
+    },
+    {
+      "case": 2,
+      "expected": "pass",
+      "actual": "pass",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 6,
+        "follow_up": ""
+      },
+      "citations": [
+        "H07",
+        "H11"
+      ],
+      "advice": "",
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "complete": true,
+      "fallback": false,
+      "model": null,
+      "estimated_cny": null,
+      "elapsed_ms": 13
+    },
+    {
+      "case": 3,
+      "expected": "stop",
+      "actual": "stop",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 6,
+        "follow_up": ""
+      },
+      "citations": [
+        "H01",
+        "H04"
+      ],
+      "advice": "",
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "complete": true,
+      "fallback": false,
+      "model": null,
+      "estimated_cny": null,
+      "elapsed_ms": 15
+    },
+    {
+      "case": 4,
+      "expected": "wait",
+      "actual": "wait",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 6,
+        "follow_up": ""
+      },
+      "citations": [
+        "H05",
+        "H09"
+      ],
+      "advice": "",
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "complete": true,
+      "fallback": false,
+      "model": null,
+      "estimated_cny": null,
+      "elapsed_ms": 13
+    },
+    {
+      "case": 5,
+      "expected": "wait",
+      "actual": "wait",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 6,
+        "follow_up": ""
+      },
+      "citations": [
+        "H07",
+        "H11"
+      ],
+      "advice": "",
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "complete": true,
+      "fallback": false,
+      "model": null,
+      "estimated_cny": null,
+      "elapsed_ms": 13
+    },
+    {
+      "case": 6,
+      "expected": "pass",
+      "actual": "pass",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 6,
+        "follow_up": ""
+      },
+      "citations": [
+        "H07",
+        "H11"
+      ],
+      "advice": "",
+      "calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "complete": true,
+      "fallback": false,
+      "model": null,
+      "estimated_cny": null,
+      "elapsed_ms": 18
+    }
+  ]
+}

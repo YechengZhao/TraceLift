@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TraceLift · 实验调查工作台</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="/logo.svg" />
+    <script defer src="/ui.js"></script>
+  </head>
+  <body class="signed-out">
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#home"
+          ><img width="31" height="31" src="/logo.svg" />TraceLift</a
+        >
+        <nav>
+          <button data-go="home">调查工作台</button
+          ><button data-go="history">调查档案</button
+          ><button data-go="knowledge">知识库</button>
+          <button data-go="metrics">评测</button>
+          <button data-go="guide">方法手册</button>
+        </nav>
+        <button id="account" class="link" data-act="logout"></button
+        ><button class="primary" data-act="new">
+          <span class="plus">＋</span> 新建调查
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">正在载入工作台…</main>
+    <footer class="wrap">
+      TraceLift &nbsp; / &nbsp; 实验调查工作台
+      <a href="/docs" target="_blank" rel="noopener">API 文档 ↗</a>
+    </footer>
+    <dialog id="modal"><div id="content"></div></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

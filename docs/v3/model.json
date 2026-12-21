@@ -1,0 +1,253 @@
+{
+  "mode": "model",
+  "total": 6,
+  "matched": 6,
+  "fallbacks": 0,
+  "extra_tools": 2,
+  "model_calls": 40,
+  "blocked_advice": 0,
+  "input_tokens": 23146,
+  "output_tokens": 286,
+  "referenced_proposals": 3,
+  "ambiguous": 3,
+  "cases": [
+    {
+      "case": 1,
+      "expected": "stop",
+      "actual": "stop",
+      "correct": true,
+      "steps": [
+        "uplift",
+        "allocation",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 8,
+        "follow_up": "当前调查"
+      },
+      "citations": [
+        "H02",
+        "H04"
+      ],
+      "advice": "再按实验前人群占比复算同权差",
+      "calls": 9,
+      "prompt_tokens": 5353,
+      "completion_tokens": 55,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "searched": true,
+      "proposal": {
+        "ref": "H02",
+        "tool": "allocation",
+        "hypothesis": "先检查分层字段的快照时间是否早于随机分配",
+        "check": "再按实验前人群占比复算同权差",
+        "against": "若标签会随新版行为改变"
+      },
+      "elapsed_ms": 15409
+    },
+    {
+      "case": 2,
+      "expected": "pass",
+      "actual": "pass",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize"
+      ],
+      "additional": 1,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 9,
+        "follow_up": "区间下界需超过预先约定的最小收益"
+      },
+      "citations": [
+        "H07",
+        "H16"
+      ],
+      "advice": "",
+      "calls": 6,
+      "prompt_tokens": 3304,
+      "completion_tokens": 40,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "searched": true,
+      "quality_reason": "建议空泛或假设与反证重复",
+      "elapsed_ms": 9684
+    },
+    {
+      "case": 3,
+      "expected": "stop",
+      "actual": "stop",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 7,
+        "follow_up": "核对分流服务的哈希键"
+      },
+      "citations": [
+        "H04",
+        "H01"
+      ],
+      "advice": "只有曝光后偏离时再检查客户端上报",
+      "calls": 6,
+      "prompt_tokens": 3695,
+      "completion_tokens": 48,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "searched": true,
+      "proposal": {
+        "ref": "H04",
+        "tool": "uplift",
+        "hypothesis": "分配时就不平衡应检查配置与哈希桶",
+        "check": "只有曝光后偏离时再检查客户端上报",
+        "against": "过滤和去重"
+      },
+      "elapsed_ms": 14077
+    },
+    {
+      "case": 4,
+      "expected": "wait",
+      "actual": "wait",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 6,
+        "follow_up": "核对分母和转化观测期"
+      },
+      "citations": [
+        "H05",
+        "H09"
+      ],
+      "advice": "",
+      "calls": 5,
+      "prompt_tokens": 2519,
+      "completion_tokens": 55,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "searched": true,
+      "quality_reason": "建议空泛或假设与反证重复",
+      "elapsed_ms": 13079
+    },
+    {
+      "case": 5,
+      "expected": "wait",
+      "actual": "wait",
+      "correct": true,
+      "steps": [
+        "uplift",
+        "allocation",
+        "segments",
+        "standardize"
+      ],
+      "additional": 1,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 8,
+        "follow_up": "区间下界需超过预先约定的最小收益"
+      },
+      "citations": [
+        "H07",
+        "H16"
+      ],
+      "advice": "检查退款率",
+      "calls": 6,
+      "prompt_tokens": 3386,
+      "completion_tokens": 49,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "searched": true,
+      "proposal": {
+        "ref": "H07",
+        "tool": "uplift",
+        "hypothesis": "区间下界需超过预先约定的最小收益",
+        "check": "检查退款率",
+        "against": "客诉和响应耗时和留存是否恶化"
+      },
+      "elapsed_ms": 10747
+    },
+    {
+      "case": 6,
+      "expected": "pass",
+      "actual": "pass",
+      "correct": true,
+      "steps": [
+        "uplift",
+        "allocation",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 12,
+        "follow_up": "区间下界需超过预先约定的最小收益"
+      },
+      "citations": [
+        "H07",
+        "H16"
+      ],
+      "advice": "",
+      "calls": 8,
+      "prompt_tokens": 4889,
+      "completion_tokens": 39,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "searched": true,
+      "quality_reason": "建议空泛或假设与反证重复",
+      "elapsed_ms": 14876
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "model_faults_passed": 30,
+  "faults": 30,
+  "recoveries_passed": 18,
+  "recoveries": 18,
+  "competing_workers": 4,
+  "fault_trials": [
+    {
+      "id": 1,
+      "kind": "timeout",
+      "passed": true,
+      "reason": "ReadTimeout"
+    },
+    {
+      "id": 2,
+      "kind": "unknown_tool",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 3,
+      "kind": "early_finish",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 4,
+      "kind": "bad_args",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 5,
+      "kind": "bad_citation",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 6,
+      "kind": "timeout",
+      "passed": true,
+      "reason": "ReadTimeout"
+    },
+    {
+      "id": 7,
+      "kind": "unknown_tool",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 8,
+      "kind": "early_finish",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 9,
+      "kind": "bad_args",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 10,
+      "kind": "bad_citation",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 11,
+      "kind": "timeout",
+      "passed": true,
+      "reason": "ReadTimeout"
+    },
+    {
+      "id": 12,
+      "kind": "unknown_tool",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 13,
+      "kind": "early_finish",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 14,
+      "kind": "bad_args",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 15,
+      "kind": "bad_citation",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 16,
+      "kind": "timeout",
+      "passed": true,
+      "reason": "ReadTimeout"
+    },
+    {
+      "id": 17,
+      "kind": "unknown_tool",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 18,
+      "kind": "early_finish",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 19,
+      "kind": "bad_args",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 20,
+      "kind": "bad_citation",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 21,
+      "kind": "timeout",
+      "passed": true,
+      "reason": "ReadTimeout"
+    },
+    {
+      "id": 22,
+      "kind": "unknown_tool",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 23,
+      "kind": "early_finish",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 24,
+      "kind": "bad_args",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 25,
+      "kind": "bad_citation",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 26,
+      "kind": "timeout",
+      "passed": true,
+      "reason": "ReadTimeout"
+    },
+    {
+      "id": 27,
+      "kind": "unknown_tool",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 28,
+      "kind": "early_finish",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 29,
+      "kind": "bad_args",
+      "passed": true,
+      "reason": "ValueError"
+    },
+    {
+      "id": 30,
+      "kind": "bad_citation",
+      "passed": true,
+      "reason": "ValueError"
+    }
+  ],
+  "recovery_trials": [
+    {
+      "id": 1,
+      "kept": 1,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 2,
+      "kept": 2,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 3,
+      "kept": 3,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 4,
+      "kept": 4,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 5,
+      "kept": 5,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 6,
+      "kept": 6,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 7,
+      "kept": 1,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 8,
+      "kept": 2,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 9,
+      "kept": 3,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 10,
+      "kept": 4,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 11,
+      "kept": 5,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 12,
+      "kept": 6,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 13,
+      "kept": 1,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 14,
+      "kept": 2,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 15,
+      "kept": 3,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 16,
+      "kept": 4,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 17,
+      "kept": 5,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    },
+    {
+      "id": 18,
+      "kept": 6,
+      "passed": true,
+      "tools": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ]
+    }
+  ]
+}

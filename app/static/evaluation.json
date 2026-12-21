@@ -1,0 +1,95 @@
+{
+  "retrieval": {
+    "tags": {
+      "hit1": 10,
+      "hit3": 30,
+      "mrr": 0.385,
+      "ndcg3": 0.333
+    },
+    "bm25": {
+      "hit1": 34,
+      "hit3": 47,
+      "mrr": 0.6657,
+      "ndcg3": 0.6471
+    },
+    "dense": {
+      "hit1": 45,
+      "hit3": 59,
+      "mrr": 0.8153,
+      "ndcg3": 0.8309
+    },
+    "hybrid": {
+      "hit1": 41,
+      "hit3": 55,
+      "mrr": 0.7676,
+      "ndcg3": 0.7684
+    },
+    "rerank": {
+      "hit1": 46,
+      "hit3": 59,
+      "mrr": 0.8307,
+      "ndcg3": 0.8408
+    }
+  },
+  "models": [
+    {
+      "name": "逐轮决策",
+      "calls": 40,
+      "tokens": 23432,
+      "retained": 3
+    },
+    {
+      "name": "收尾诊断",
+      "calls": 6,
+      "tokens": 3186,
+      "retained": 2
+    }
+  ],
+  "load": [
+    {
+      "completed": 100,
+      "end_p95_ms": 683.7,
+      "throughput": 42.466
+    },
+    {
+      "completed": 100,
+      "end_p95_ms": 245.44,
+      "throughput": 58.587
+    },
+    {
+      "completed": 100,
+      "end_p95_ms": 220.04,
+      "throughput": 63.528
+    },
+    {
+      "completed": 100,
+      "end_p95_ms": 1245.67,
+      "throughput": 27.412
+    },
+    {
+      "completed": 100,
+      "end_p95_ms": 292.96,
+      "throughput": 50.154
+    },
+    {
+      "completed": 100,
+      "end_p95_ms": 382.35,
+      "throughput": 43.857
+    }
+  ],
+  "history": {
+    "tags": 20,
+    "bm25": 42,
+    "dense": 54,
+    "hybrid": 49,
+    "rerank": 56
+  },
+  "pooled_p95": 415.97,
+  "recovery": {
+    "model_faults_passed": 30,
+    "faults": 30,
+    "recoveries_passed": 18,
+    "recoveries": 18,
+    "competing_workers": 4
+  }
+}

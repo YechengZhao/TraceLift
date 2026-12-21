@@ -1,0 +1,853 @@
+{
+  "storage": "SQLite",
+  "queue": true,
+  "jobs": 100,
+  "in_flight": 10,
+  "seconds": 1.994,
+  "completed": 100,
+  "throughput": 50.154,
+  "submit_p50_ms": 17.82,
+  "submit_p95_ms": 59.27,
+  "submit_p99_ms": 81.11,
+  "end_p50_ms": 198.46,
+  "end_p95_ms": 292.96,
+  "end_p99_ms": 352.19,
+  "duplicates": {
+    "requests": 20,
+    "received_ids": [
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204,
+      204
+    ],
+    "unique_ids": 1,
+    "conflict": 409,
+    "saved_steps": [
+      "allocation",
+      "uplift",
+      "segments",
+      "standardize",
+      "sensitivity",
+      "reweight",
+      "contribution"
+    ]
+  },
+  "trials": [
+    {
+      "i": 0,
+      "rid": 104,
+      "level": "stop",
+      "success": true,
+      "submit": 12.21,
+      "end": 147.13
+    },
+    {
+      "i": 1,
+      "rid": 110,
+      "level": "pass",
+      "success": true,
+      "submit": 59.0,
+      "end": 202.39
+    },
+    {
+      "i": 2,
+      "rid": 106,
+      "level": "stop",
+      "success": true,
+      "submit": 55.92,
+      "end": 200.06
+    },
+    {
+      "i": 3,
+      "rid": 111,
+      "level": "wait",
+      "success": true,
+      "submit": 68.77,
+      "end": 302.49
+    },
+    {
+      "i": 4,
+      "rid": 107,
+      "level": "stop",
+      "success": true,
+      "submit": 55.94,
+      "end": 188.83
+    },
+    {
+      "i": 5,
+      "rid": 108,
+      "level": "pass",
+      "success": true,
+      "submit": 59.27,
+      "end": 190.83
+    },
+    {
+      "i": 6,
+      "rid": 113,
+      "level": "stop",
+      "success": true,
+      "submit": 81.11,
+      "end": 292.96
+    },
+    {
+      "i": 7,
+      "rid": 109,
+      "level": "wait",
+      "success": true,
+      "submit": 58.59,
+      "end": 187.33
+    },
+    {
+      "i": 8,
+      "rid": 112,
+      "level": "stop",
+      "success": true,
+      "submit": 81.34,
+      "end": 286.44
+    },
+    {
+      "i": 9,
+      "rid": 105,
+      "level": "pass",
+      "success": true,
+      "submit": 53.86,
+      "end": 206.31
+    },
+    {
+      "i": 10,
+      "rid": 114,
+      "level": "stop",
+      "success": true,
+      "submit": 5.98,
+      "end": 352.19
+    },
+    {
+      "i": 11,
+      "rid": 115,
+      "level": "wait",
+      "success": true,
+      "submit": 27.6,
+      "end": 141.02
+    },
+    {
+      "i": 12,
+      "rid": 116,
+      "level": "stop",
+      "success": true,
+      "submit": 29.97,
+      "end": 139.42
+    },
+    {
+      "i": 13,
+      "rid": 117,
+      "level": "pass",
+      "success": true,
+      "submit": 31.32,
+      "end": 139.45
+    },
+    {
+      "i": 14,
+      "rid": 118,
+      "level": "stop",
+      "success": true,
+      "submit": 36.53,
+      "end": 153.37
+    },
+    {
+      "i": 15,
+      "rid": 119,
+      "level": "wait",
+      "success": true,
+      "submit": 44.31,
+      "end": 149.69
+    },
+    {
+      "i": 16,
+      "rid": 120,
+      "level": "stop",
+      "success": true,
+      "submit": 72.76,
+      "end": 282.09
+    },
+    {
+      "i": 17,
+      "rid": 121,
+      "level": "pass",
+      "success": true,
+      "submit": 15.14,
+      "end": 311.47
+    },
+    {
+      "i": 18,
+      "rid": 122,
+      "level": "stop",
+      "success": true,
+      "submit": 11.0,
+      "end": 223.58
+    },
+    {
+      "i": 19,
+      "rid": 123,
+      "level": "wait",
+      "success": true,
+      "submit": 15.43,
+      "end": 164.41
+    },
+    {
+      "i": 20,
+      "rid": 124,
+      "level": "stop",
+      "success": true,
+      "submit": 22.45,
+      "end": 235.85
+    },
+    {
+      "i": 21,
+      "rid": 125,
+      "level": "pass",
+      "success": true,
+      "submit": 18.29,
+      "end": 153.23
+    },
+    {
+      "i": 22,
+      "rid": 126,
+      "level": "stop",
+      "success": true,
+      "submit": 18.78,
+      "end": 198.42
+    },
+    {
+      "i": 23,
+      "rid": 127,
+      "level": "wait",
+      "success": true,
+      "submit": 14.25,
+      "end": 228.96
+    },
+    {
+      "i": 24,
+      "rid": 128,
+      "level": "stop",
+      "success": true,
+      "submit": 18.14,
+      "end": 244.49
+    },
+    {
+      "i": 25,
+      "rid": 129,
+      "level": "pass",
+      "success": true,
+      "submit": 50.66,
+      "end": 157.76
+    },
+    {
+      "i": 26,
+      "rid": 130,
+      "level": "stop",
+      "success": true,
+      "submit": 44.9,
+      "end": 234.56
+    },
+    {
+      "i": 27,
+      "rid": 134,
+      "level": "wait",
+      "success": true,
+      "submit": 57.92,
+      "end": 265.97
+    },
+    {
+      "i": 28,
+      "rid": 132,
+      "level": "stop",
+      "success": true,
+      "submit": 41.6,
+      "end": 236.42
+    },
+    {
+      "i": 29,
+      "rid": 131,
+      "level": "pass",
+      "success": true,
+      "submit": 29.0,
+      "end": 138.91
+    },
+    {
+      "i": 30,
+      "rid": 133,
+      "level": "stop",
+      "success": true,
+      "submit": 16.32,
+      "end": 210.44
+    },
+    {
+      "i": 31,
+      "rid": 135,
+      "level": "wait",
+      "success": true,
+      "submit": 5.5,
+      "end": 187.32
+    },
+    {
+      "i": 32,
+      "rid": 136,
+      "level": "stop",
+      "success": true,
+      "submit": 6.36,
+      "end": 206.16
+    },
+    {
+      "i": 33,
+      "rid": 138,
+      "level": "pass",
+      "success": true,
+      "submit": 19.72,
+      "end": 203.35
+    },
+    {
+      "i": 34,
+      "rid": 137,
+      "level": "stop",
+      "success": true,
+      "submit": 10.17,
+      "end": 298.01
+    },
+    {
+      "i": 35,
+      "rid": 139,
+      "level": "wait",
+      "success": true,
+      "submit": 7.36,
+      "end": 209.05
+    },
+    {
+      "i": 36,
+      "rid": 140,
+      "level": "stop",
+      "success": true,
+      "submit": 8.62,
+      "end": 225.74
+    },
+    {
+      "i": 37,
+      "rid": 141,
+      "level": "pass",
+      "success": true,
+      "submit": 6.4,
+      "end": 117.22
+    },
+    {
+      "i": 38,
+      "rid": 142,
+      "level": "stop",
+      "success": true,
+      "submit": 21.69,
+      "end": 126.56
+    },
+    {
+      "i": 39,
+      "rid": 143,
+      "level": "wait",
+      "success": true,
+      "submit": 23.55,
+      "end": 147.97
+    },
+    {
+      "i": 40,
+      "rid": 146,
+      "level": "stop",
+      "success": true,
+      "submit": 62.2,
+      "end": 280.39
+    },
+    {
+      "i": 41,
+      "rid": 144,
+      "level": "pass",
+      "success": true,
+      "submit": 21.61,
+      "end": 129.5
+    },
+    {
+      "i": 42,
+      "rid": 145,
+      "level": "stop",
+      "success": true,
+      "submit": 14.51,
+      "end": 133.28
+    },
+    {
+      "i": 43,
+      "rid": 147,
+      "level": "wait",
+      "success": true,
+      "submit": 16.55,
+      "end": 137.98
+    },
+    {
+      "i": 44,
+      "rid": 149,
+      "level": "stop",
+      "success": true,
+      "submit": 13.7,
+      "end": 118.54
+    },
+    {
+      "i": 45,
+      "rid": 148,
+      "level": "pass",
+      "success": true,
+      "submit": 12.02,
+      "end": 116.61
+    },
+    {
+      "i": 46,
+      "rid": 150,
+      "level": "stop",
+      "success": true,
+      "submit": 6.74,
+      "end": 222.11
+    },
+    {
+      "i": 47,
+      "rid": 151,
+      "level": "wait",
+      "success": true,
+      "submit": 17.26,
+      "end": 127.8
+    },
+    {
+      "i": 48,
+      "rid": 152,
+      "level": "stop",
+      "success": true,
+      "submit": 15.8,
+      "end": 129.08
+    },
+    {
+      "i": 49,
+      "rid": 153,
+      "level": "pass",
+      "success": true,
+      "submit": 31.32,
+      "end": 143.2
+    },
+    {
+      "i": 50,
+      "rid": 154,
+      "level": "stop",
+      "success": true,
+      "submit": 21.21,
+      "end": 222.39
+    },
+    {
+      "i": 51,
+      "rid": 155,
+      "level": "wait",
+      "success": true,
+      "submit": 13.38,
+      "end": 144.43
+    },
+    {
+      "i": 52,
+      "rid": 156,
+      "level": "stop",
+      "success": true,
+      "submit": 14.49,
+      "end": 229.1
+    },
+    {
+      "i": 53,
+      "rid": 157,
+      "level": "pass",
+      "success": true,
+      "submit": 22.35,
+      "end": 129.88
+    },
+    {
+      "i": 54,
+      "rid": 158,
+      "level": "stop",
+      "success": true,
+      "submit": 23.68,
+      "end": 236.93
+    },
+    {
+      "i": 55,
+      "rid": 161,
+      "level": "wait",
+      "success": true,
+      "submit": 47.19,
+      "end": 232.31
+    },
+    {
+      "i": 56,
+      "rid": 159,
+      "level": "stop",
+      "success": true,
+      "submit": 27.03,
+      "end": 122.59
+    },
+    {
+      "i": 57,
+      "rid": 160,
+      "level": "pass",
+      "success": true,
+      "submit": 18.6,
+      "end": 114.33
+    },
+    {
+      "i": 58,
+      "rid": 162,
+      "level": "stop",
+      "success": true,
+      "submit": 44.86,
+      "end": 239.12
+    },
+    {
+      "i": 59,
+      "rid": 163,
+      "level": "wait",
+      "success": true,
+      "submit": 25.77,
+      "end": 127.43
+    },
+    {
+      "i": 60,
+      "rid": 164,
+      "level": "stop",
+      "success": true,
+      "submit": 18.61,
+      "end": 223.74
+    },
+    {
+      "i": 61,
+      "rid": 165,
+      "level": "pass",
+      "success": true,
+      "submit": 22.65,
+      "end": 122.09
+    },
+    {
+      "i": 62,
+      "rid": 166,
+      "level": "stop",
+      "success": true,
+      "submit": 9.02,
+      "end": 198.15
+    },
+    {
+      "i": 63,
+      "rid": 167,
+      "level": "wait",
+      "success": true,
+      "submit": 18.62,
+      "end": 122.31
+    },
+    {
+      "i": 64,
+      "rid": 168,
+      "level": "stop",
+      "success": true,
+      "submit": 11.56,
+      "end": 198.46
+    },
+    {
+      "i": 65,
+      "rid": 169,
+      "level": "pass",
+      "success": true,
+      "submit": 6.84,
+      "end": 207.14
+    },
+    {
+      "i": 66,
+      "rid": 170,
+      "level": "stop",
+      "success": true,
+      "submit": 12.58,
+      "end": 197.64
+    },
+    {
+      "i": 67,
+      "rid": 171,
+      "level": "wait",
+      "success": true,
+      "submit": 19.49,
+      "end": 209.25
+    },
+    {
+      "i": 68,
+      "rid": 172,
+      "level": "stop",
+      "success": true,
+      "submit": 13.28,
+      "end": 213.59
+    },
+    {
+      "i": 69,
+      "rid": 173,
+      "level": "pass",
+      "success": true,
+      "submit": 9.09,
+      "end": 111.29
+    },
+    {
+      "i": 70,
+      "rid": 174,
+      "level": "stop",
+      "success": true,
+      "submit": 10.85,
+      "end": 203.12
+    },
+    {
+      "i": 71,
+      "rid": 175,
+      "level": "wait",
+      "success": true,
+      "submit": 8.5,
+      "end": 203.01
+    },
+    {
+      "i": 72,
+      "rid": 176,
+      "level": "stop",
+      "success": true,
+      "submit": 13.9,
+      "end": 200.51
+    },
+    {
+      "i": 73,
+      "rid": 177,
+      "level": "pass",
+      "success": true,
+      "submit": 11.47,
+      "end": 193.86
+    },
+    {
+      "i": 74,
+      "rid": 178,
+      "level": "stop",
+      "success": true,
+      "submit": 17.82,
+      "end": 131.49
+    },
+    {
+      "i": 75,
+      "rid": 179,
+      "level": "wait",
+      "success": true,
+      "submit": 9.42,
+      "end": 210.3
+    },
+    {
+      "i": 76,
+      "rid": 180,
+      "level": "stop",
+      "success": true,
+      "submit": 13.53,
+      "end": 216.51
+    },
+    {
+      "i": 77,
+      "rid": 181,
+      "level": "pass",
+      "success": true,
+      "submit": 14.5,
+      "end": 212.83
+    },
+    {
+      "i": 78,
+      "rid": 183,
+      "level": "stop",
+      "success": true,
+      "submit": 47.54,
+      "end": 230.29
+    },
+    {
+      "i": 79,
+      "rid": 182,
+      "level": "wait",
+      "success": true,
+      "submit": 28.67,
+      "end": 121.44
+    },
+    {
+      "i": 80,
+      "rid": 184,
+      "level": "stop",
+      "success": true,
+      "submit": 13.06,
+      "end": 221.98
+    },
+    {
+      "i": 81,
+      "rid": 186,
+      "level": "pass",
+      "success": true,
+      "submit": 16.61,
+      "end": 207.57
+    },
+    {
+      "i": 82,
+      "rid": 185,
+      "level": "stop",
+      "success": true,
+      "submit": 14.0,
+      "end": 213.55
+    },
+    {
+      "i": 83,
+      "rid": 188,
+      "level": "wait",
+      "success": true,
+      "submit": 15.01,
+      "end": 201.36
+    },
+    {
+      "i": 84,
+      "rid": 187,
+      "level": "stop",
+      "success": true,
+      "submit": 8.39,
+      "end": 228.54
+    },
+    {
+      "i": 85,
+      "rid": 189,
+      "level": "pass",
+      "success": true,
+      "submit": 7.08,
+      "end": 400.39
+    },
+    {
+      "i": 86,
+      "rid": 190,
+      "level": "stop",
+      "success": true,
+      "submit": 9.83,
+      "end": 215.65
+    },
+    {
+      "i": 87,
+      "rid": 191,
+      "level": "wait",
+      "success": true,
+      "submit": 9.57,
+      "end": 125.9
+    },
+    {
+      "i": 88,
+      "rid": 192,
+      "level": "stop",
+      "success": true,
+      "submit": 15.0,
+      "end": 222.02
+    },
+    {
+      "i": 89,
+      "rid": 193,
+      "level": "pass",
+      "success": true,
+      "submit": 10.55,
+      "end": 125.38
+    },
+    {
+      "i": 90,
+      "rid": 194,
+      "level": "stop",
+      "success": true,
+      "submit": 14.2,
+      "end": 121.78
+    },
+    {
+      "i": 91,
+      "rid": 196,
+      "level": "wait",
+      "success": true,
+      "submit": 34.52,
+      "end": 148.12
+    },
+    {
+      "i": 92,
+      "rid": 195,
+      "level": "stop",
+      "success": true,
+      "submit": 25.75,
+      "end": 148.62
+    },
+    {
+      "i": 93,
+      "rid": 197,
+      "level": "pass",
+      "success": true,
+      "submit": 21.76,
+      "end": 144.38
+    },
+    {
+      "i": 94,
+      "rid": 198,
+      "level": "stop",
+      "success": true,
+      "submit": 35.83,
+      "end": 141.46
+    },
+    {
+      "i": 95,
+      "rid": 199,
+      "level": "wait",
+      "success": true,
+      "submit": 31.72,
+      "end": 217.39
+    },
+    {
+      "i": 96,
+      "rid": 200,
+      "level": "stop",
+      "success": true,
+      "submit": 25.11,
+      "end": 218.43
+    },
+    {
+      "i": 97,
+      "rid": 201,
+      "level": "pass",
+      "success": true,
+      "submit": 12.18,
+      "end": 195.58
+    },
+    {
+      "i": 98,
+      "rid": 202,
+      "level": "stop",
+      "success": true,
+      "submit": 6.96,
+      "end": 188.49
+    },
+    {
+      "i": 99,
+      "rid": 203,
+      "level": "wait",
+      "success": true,
+      "submit": 13.89,
+      "end": 129.69
+    }
+  ]
+}

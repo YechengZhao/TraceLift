@@ -1,0 +1,239 @@
+{
+  "mode": "assist",
+  "total": 6,
+  "matched": 6,
+  "fallbacks": 0,
+  "extra_tools": 0,
+  "model_calls": 6,
+  "blocked_advice": 0,
+  "input_tokens": 3003,
+  "output_tokens": 183,
+  "referenced_proposals": 2,
+  "ambiguous": 4,
+  "cases": [
+    {
+      "case": 1,
+      "expected": "stop",
+      "actual": "stop",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight",
+        "contribution"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 303,
+        "follow_up": ""
+      },
+      "citations": [
+        "H02",
+        "H04"
+      ],
+      "advice": "若标签会随新版行为改变",
+      "calls": 1,
+      "prompt_tokens": 577,
+      "completion_tokens": 40,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "proposal": {
+        "ref": "H02",
+        "tool": "allocation",
+        "hypothesis": "先检查分层字段的快照时间是否早于随机分配",
+        "check": "若标签会随新版行为改变",
+        "against": "当前分层无法直接识别因果效应"
+      },
+      "elapsed_ms": 3841
+    },
+    {
+      "case": 2,
+      "expected": "pass",
+      "actual": "pass",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 6,
+        "follow_up": ""
+      },
+      "citations": [
+        "H07",
+        "H11"
+      ],
+      "advice": "",
+      "calls": 1,
+      "prompt_tokens": 452,
+      "completion_tokens": 16,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "quality_reason": "建议空泛或假设与反证重复",
+      "elapsed_ms": 2026
+    },
+    {
+      "case": 3,
+      "expected": "stop",
+      "actual": "stop",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 5,
+        "follow_up": ""
+      },
+      "citations": [
+        "H01",
+        "H04"
+      ],
+      "advice": "",
+      "calls": 1,
+      "prompt_tokens": 575,
+      "completion_tokens": 42,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "quality_reason": "建议空泛或假设与反证重复",
+      "elapsed_ms": 3544
+    },
+    {
+      "case": 4,
+      "expected": "wait",
+      "actual": "wait",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 5,
+        "follow_up": ""
+      },
+      "citations": [
+        "H05",
+        "H09"
+      ],
+      "advice": "",
+      "calls": 1,
+      "prompt_tokens": 412,
+      "completion_tokens": 43,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "quality_reason": "建议空泛或假设与反证重复",
+      "elapsed_ms": 3065
+    },
+    {
+      "case": 5,
+      "expected": "wait",
+      "actual": "wait",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 7,
+        "follow_up": ""
+      },
+      "citations": [
+        "H07",
+        "H11"
+      ],
+      "advice": "",
+      "calls": 1,
+      "prompt_tokens": 452,
+      "completion_tokens": 16,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "quality_reason": "建议空泛或假设与反证重复",
+      "elapsed_ms": 2210
+    },
+    {
+      "case": 6,
+      "expected": "pass",
+      "actual": "pass",
+      "correct": true,
+      "steps": [
+        "allocation",
+        "uplift",
+        "segments",
+        "standardize",
+        "sensitivity",
+        "reweight"
+      ],
+      "additional": 0,
+      "retrieval": {
+        "mode": "rerank",
+        "encoder": "bge-small-zh-v1.5-q8-15b717c3",
+        "degraded": false,
+        "candidates": 16,
+        "elapsed_ms": 4,
+        "follow_up": ""
+      },
+      "citations": [
+        "H07",
+        "H11"
+      ],
+      "advice": "计划评估",
+      "calls": 1,
+      "prompt_tokens": 535,
+      "completion_tokens": 26,
+      "complete": true,
+      "fallback": false,
+      "model": "qwen2.5-0.5b-q4",
+      "estimated_cny": null,
+      "proposal": {
+        "ref": "H07",
+        "tool": "segments",
+        "hypothesis": "观察期和潜在代价",
+        "check": "计划评估",
+        "against": "连续监控需另设序贯检验方案"
+      },
+      "elapsed_ms": 3295
+    }
+  ]
+}
