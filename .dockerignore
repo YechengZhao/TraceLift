@@ -1,0 +1,12 @@
+.venv
+__pycache__
+**/__pycache__
+data
+.env*
+.git
+*.db*
+.pytest_cache
+.ruff_cache
+.model-env
+
+wheels
